@@ -16,16 +16,15 @@
   <script src="//cdn.datatables.net/1.10.1/js/jquery.dataTables.min.js"></script>
   <script src="/static/dataTables.min.js"></script>
   <script type="text/javascript" src="https://www.google.com/jsapi"></script>
-  <div style="background:#F26711; padding: 20px">
-  <div class="pull-left" style="padding-right: 20px">
-    <img src="/static/pkgsrc-white.png" width="64px" height="64px">
-  </div>
-  <h1 style="color: white">BulkTracker
-    <small style="color: white">pkgsrc bulk build status</small>
-  </h1>
+  <div class="d-flex align-items-center mb-3" style="background:#F26711; padding: 20px">
+    <div style="padding-right: 20px">
+      <img src="/static/pkgsrc-white.png" width="64" height="64">
+    </div>
+    <h1 class="mb-0" style="color: white">BulkTracker
+      <small class="fs-4 fw-normal" style="color: white">pkgsrc bulk build status</small>
+    </h1>
   </div>
   <div class="container">
-  <div class="row">
 
     <h2>Build results for <span id="pkgname-header">www/firefox</span></h2>
 
@@ -54,11 +53,11 @@
 	4: "indirect-prefailed"
       };
       var classes = {
-	0: "success text-success",
-	1: "info text-info",
-	2: "danger text-danger",
-	3: "warning text-warning",
-	4: "info text-info"
+	0: "table-success text-success-emphasis",
+	1: "table-info text-info-emphasis",
+	2: "table-danger text-danger-emphasis",
+	3: "table-warning text-warning-emphasis",
+	4: "table-info text-info-emphasis"
       };
 
       $(document).ready(function() {
@@ -102,7 +101,6 @@
 
     </script>
 
-  </div>
   </div>
   </body>
 </html>

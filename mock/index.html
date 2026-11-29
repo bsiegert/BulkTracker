@@ -16,26 +16,23 @@
     
   </head>
   <body>
-  <!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
   <script src="/static/jquery.min.js"></script>
-  <!-- Include all compiled plugins (below), or include individual files as needed -->
   <script src="/static/bootstrap.min.js"></script>
-  <div style="background:#F26711; padding: 20px">
-  <div class="pull-left" style="padding-right: 20px">
-    <img src="/static/pkgsrc-white.png" width="64px" height="64px">
-  </div>
-  <h1 style="color: white">BulkTracker
-    <small style="color: white">pkgsrc bulk build status</small>
-  </h1>
+  <div class="d-flex align-items-center mb-3" style="background:#F26711; padding: 20px">
+    <div style="padding-right: 20px">
+      <img src="/static/pkgsrc-white.png" width="64" height="64">
+    </div>
+    <h1 class="mb-0" style="color: white">BulkTracker
+      <small class="fs-4 fw-normal" style="color: white">pkgsrc bulk build status</small>
+    </h1>
   </div>
   <div class="container">
-  <div class="row">
 
-  <div class="jumbotron">
-    <p>BulkTracker is a web app to follow bulk build status in pkgsrc,
+  <div class="p-5 mb-4 bg-body-tertiary rounded-3">
+    <p class="fs-5">BulkTracker is a web app to follow bulk build status in pkgsrc,
       the <a href="http://www.NetBSD.org/">NetBSD</a> package collection.
     </p>
-    <p>
+    <p class="mb-0">
       <a class="btn btn-primary btn-lg" role="button" href="http://www.pkgsrc.org/">Learn more about pkgsrc</a>
     </p>
   </div>
@@ -44,22 +41,18 @@
 
   <h2>Search for package results (Beta)</h2>
 
-    <form id="pkgresults" class="form-inline col-lg-12">
-      <div class="form-group">
-	<div class="input-group">
-	  <input id="results-pkg" type="text" class="form-control" placeholder="category/package">
-	  <span class="input-group-btn">
-	    <button id="results-submit" class="btn btn-warning" type="submit">Show results</button>
-	  </span>
-	</div>
+    <form id="pkgresults" class="mb-3">
+      <div class="input-group">
+	<input id="results-pkg" type="text" class="form-control" placeholder="category/package">
+	<button id="results-submit" class="btn btn-warning" type="submit">Show results</button>
       </div>
     </form>
 
-    <p class="text-muted col-lg-12" style="margin: 20px 0px">
+    <p class="text-body-secondary my-3">
       Enter a full package name in the box, or select a category from the list below.
     </p>
 
-    <ul id="categories" class="list-inline col-lg-12">
+    <ul id="categories" class="list-inline">
     </ul>
 
   <script src="/static/category-collapse.js"></script>
@@ -72,7 +65,7 @@
     });
   </script>
 
-  </div><div class="row">
+  <div class="mt-4">
 
   <h2>Latest Builds per Platform&nbsp; <a href="/builds" class="btn btn-primary">Show all</a></h2>
 
@@ -93,7 +86,7 @@
 	<td>
 	  <span class="text-success">14295 ok</span> /
 	  <span class="text-danger">52 failed</span> /
-	  <span class="text-warning">197 indirect-failed</span>
+	  <span class="text-warning-emphasis">197 indirect-failed</span>
 	</td>
 	<td>jperkin</td>
       </tr>
@@ -103,7 +96,7 @@
 	<td>
 	  <span class="text-success">14295 ok</span> /
 	  <span class="text-danger">52 failed</span> /
-	  <span class="text-warning">197 indirect-failed</span>
+	  <span class="text-warning-emphasis">197 indirect-failed</span>
 	</td>
 	<td>joerg</td>
       </tr>
@@ -113,7 +106,7 @@
 	<td>
 	  <span class="text-success">14295 ok</span> /
 	  <span class="text-danger">52 failed</span> /
-	  <span class="text-warning">197 indirect-failed</span>
+	  <span class="text-warning-emphasis">197 indirect-failed</span>
 	</td>
 	<td>jperkin</td>
       </tr>
@@ -123,7 +116,7 @@
 	<td>
 	  <span class="text-success">10284 ok</span> /
 	  <span class="text-danger">112 failed</span> /
-	  <span class="text-warning">2401 indirect-failed</span>
+	  <span class="text-warning-emphasis">2401 indirect-failed</span>
 	</td>
 	<td>jperkin</td>
       </tr>
@@ -133,13 +126,12 @@
 	<td>
 	  <span class="text-success">7286 ok</span> /
 	  <span class="text-danger">1024 failed</span> /
-	  <span class="text-warning">4223 indirect-failed</span>
+	  <span class="text-warning-emphasis">4223 indirect-failed</span>
 	</td>
 	<td>bsiegert</td>
       </tr>
     </tbody>
   </table>
-
 
   </div>
   </div>
