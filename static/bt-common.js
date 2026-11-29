@@ -7,9 +7,9 @@ var statuses = {
 };
 
 var classes = {
-    0: "success text-success",
-    1: "info text-info",
-    2: "danger text-danger",
-    3: "warning text-warning",
-    4: "info text-info"
+    0: "table-success text-success-emphasis",
+    1: "table-info text-info-emphasis",
+    2: "table-danger text-danger-emphasis",
+    3: "table-warning text-warning-emphasis",
+    4: "table-info text-info-emphasis"
 };

@@ -11,15 +11,15 @@
 		{{.PkgMaintainer}}
 	</td>
 	{{if eq .BuildStatus 0}}
-	<td class="success text-success">ok</td>
+	<td class="table-success text-success-emphasis">ok</td>
 	{{else if eq .BuildStatus 1}}
-	<td class="info text-info">prefailed</td>
+	<td class="table-info text-info-emphasis">prefailed</td>
 	{{else if eq .BuildStatus 2}}
-	<td class="danger text-danger">failed</td>
+	<td class="table-danger text-danger-emphasis">failed</td>
 	{{else if eq .BuildStatus 3}}
-	<td class="warning text-warning">indirect-failed</td>
+	<td class="table-warning text-warning-emphasis">indirect-failed</td>
 	{{else if eq .BuildStatus 4}}
-	<td class="info text-info">indirect-prefailed</td>
+	<td class="table-info text-info-emphasis">indirect-prefailed</td>
 	{{end}}
 	<td>
 	  {{.Breaks}}

@@ -15,11 +15,18 @@
       .column-item {
         width: 16em;
       }
-      #results-pkg {
-        width: 40em;
-      }
       .dataTables_filter {
         float: right;
+      }
+      .input-group > .select2-container--bootstrap {
+        flex: 1 1 auto;
+        width: 1% !important;
+      }
+      .input-group > .select2-container--bootstrap .select2-selection--single {
+        height: 100%;
+        line-height: 1.5;
+        padding: .375rem 1.5rem .375rem .75rem;
+        font-size: 1rem;
       }
     </style>
   </head>
@@ -35,17 +42,16 @@
   <script src="{{.BasePath}}static/select2.min.js"></script>
   <script src="{{.BasePath}}static/chart.umd.js"></script>
   <!--<script type="text/javascript" src="https://www.google.com/jsapi"></script>-->
-  <div style="background:#F26711; padding: 20px; margin-bottom: 20px">
-  <div class="pull-left" style="padding-right: 20px">
-    <a href="{{.BasePath}}"><img src="{{.BasePath}}static/pkgsrc-white.png" width="64px" height="64px"></a>
-  </div>
-  <h1>
-    <a href="{{.BasePath}}" style="color: white">
-      BulkTracker
-      <small style="color: white">pkgsrc bulk build status</small>
-    </a>
-  </h1>
+  <div class="d-flex align-items-center mb-3" style="background:#F26711; padding: 20px">
+    <div style="padding-right: 20px">
+      <a href="{{.BasePath}}"><img src="{{.BasePath}}static/pkgsrc-white.png" width="64" height="64"></a>
+    </div>
+    <h1 class="mb-0">
+      <a href="{{.BasePath}}" class="text-decoration-none" style="color: white">
+        BulkTracker
+        <small class="fs-4 fw-normal" style="color: white">pkgsrc bulk build status</small>
+      </a>
+    </h1>
   </div>
   <div class="container">
-  <div class="row">
 

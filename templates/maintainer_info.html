@@ -1,17 +1,17 @@
-<dl class="dl-horizontal" style="font-size: 120%">
-  <dt>Maintainer address</dt>
-  <dd>{{.Address}}
-  <dt># maintained<dt>
-  <dd>
+<dl class="row" style="font-size: 120%">
+  <dt class="col-sm-3 text-sm-end">Maintainer address</dt>
+  <dd class="col-sm-9">{{.Address}}</dd>
+  <dt class="col-sm-3 text-sm-end"># maintained</dt>
+  <dd class="col-sm-9">
     {{len .Pkgs}}
     (as of <a href="{{.BasePath}}build/{{.BuildID}}">this build</a>)
   </dd>
-<dl>
+</dl>
 
 <h2>Packages for this maintainer</h2>
 
 <ul class="list-inline">
   {{$bp := .BasePath}}{{range $p := .Pkgs}}
-    <li style="width: 30em"><a href="{{$bp}}{{.}}">{{.}}</a></li>
+    <li class="list-inline-item" style="width: 30em"><a href="{{$bp}}{{.}}">{{.}}</a></li>
   {{end}}
 </ul>

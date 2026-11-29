@@ -24,14 +24,14 @@ $(document).ready(function() {
       // Add shortcut unicode character to the displayURL
       displayURL = displayURL + " &#x21D7;"; // Unicode character for link
 
-      $("a[name=build-stages]").removeClass("btn-warning").addClass("btn-default");
+      $("a[name=build-stages]").removeClass("btn-warning").addClass("btn-outline-secondary");
 
       if (activeLogName == text) {
         $("#logContainer").hide();
         activeLogName = "";
         return;
       } else {
-        $(this).removeClass("btn-default").addClass("btn-warning");
+        $(this).removeClass("btn-outline-secondary").addClass("btn-warning");
         activeLogName = text;
       }
 

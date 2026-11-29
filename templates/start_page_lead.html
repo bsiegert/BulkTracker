@@ -1,8 +1,8 @@
-  <div class="jumbotron">
-    <p>BulkTracker is a web app to follow bulk build status in pkgsrc,
+  <div class="p-5 mb-4 bg-body-tertiary rounded-3">
+    <p class="fs-5">BulkTracker is a web app to follow bulk build status in pkgsrc,
       the <a href="//www.NetBSD.org/">NetBSD</a> package collection.
     </p>
-    <p>
+    <p class="mb-0">
       <a class="btn btn-primary btn-lg" role="button" href="//www.pkgsrc.org/">Learn more about pkgsrc</a>
     </p>
   </div>
@@ -11,15 +11,11 @@
 
   <h2>Package Results</h2>
 
-  <form id="pkgresults" class="form-inline col-lg-6">
-    <div class="form-group">
+  <div class="row mb-3">
+    <form id="pkgresults" class="col-lg-6">
       <div class="input-group">
-	<select id="results-pkg" type="text" class="form-control" placeholder="category/package"></select>
-	<span class="input-group-btn">
-	  <button id="results-submit" class="btn btn-warning" type="submit">Show results</button>
-	</span>
+        <select id="results-pkg" class="form-select" placeholder="category/package"></select>
+        <button id="results-submit" class="btn btn-warning" type="submit">Show results</button>
       </div>
-    </div>
-  </form>
-
-  </div><div class="row" style="padding-top: 1em">
+    </form>
+  </div>

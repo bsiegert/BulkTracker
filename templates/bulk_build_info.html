@@ -1,24 +1,25 @@
+    <div class="row">
       <div class="col-md-9">
-        <dl class="dl-horizontal" style="font-size: 120%">
-	  {{if .Branch}}<dt>Branch</dt>
-	  <dd>{{.Branch}}</dd>{{end}}
-	  <dt>Platform</dt>
-	  <dd>{{.Platform}}</dd>
-	  <dt>Compiler</dt>
-	  <dd>{{.Compiler}}</dd>
-	  <dt>Timestamp</dt>
-	  <dd>{{.BuildTs}}</dd>
-	  <dt>User</dt>
-	  <dd>{{.BuildUser}}</dd>
+        <dl class="row" style="font-size: 120%">
+	  {{if .Branch}}<dt class="col-sm-3 text-sm-end">Branch</dt>
+	  <dd class="col-sm-9">{{.Branch}}</dd>{{end}}
+	  <dt class="col-sm-3 text-sm-end">Platform</dt>
+	  <dd class="col-sm-9">{{.Platform}}</dd>
+	  <dt class="col-sm-3 text-sm-end">Compiler</dt>
+	  <dd class="col-sm-9">{{.Compiler}}</dd>
+	  <dt class="col-sm-3 text-sm-end">Timestamp</dt>
+	  <dd class="col-sm-9">{{.BuildTs}}</dd>
+	  <dt class="col-sm-3 text-sm-end">User</dt>
+	  <dd class="col-sm-9">{{.BuildUser}}</dd>
 	  {{if .ReportUrl}}
-	  <dt>Report URL</dt>
-	  <dd>
+	  <dt class="col-sm-3 text-sm-end">Report URL</dt>
+	  <dd class="col-sm-9">
 		<a href="{{.ReportUrl}}">{{.ReportUrl}}</a>
 	  </dd>
 	  {{end}}
 	  {{if .LastError.Valid}}
-	  <dt>Last error</dt>
-	  <dd style = "color: red">
+	  <dt class="col-sm-3 text-sm-end">Last error</dt>
+	  <dd class="col-sm-9" style="color: red">
 		{{.LastError.String}}
 	  </dd>
 	  {{end}}
@@ -28,7 +29,6 @@
 	<canvas id="bulk-pie" width="180" height="180"></canvas>
       </div>
     </div>
-    <div class="row">
       <script type="text/javascript">
 
 	$(function() {

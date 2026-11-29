@@ -14,7 +14,7 @@ bt.builds.columns = [
   {data: "Platform"},
   {
     render: (data, type, row) =>
-      `<span class=\"text-danger\">${row.NumFailed} failed</span> / <span class=\"text-warning\">${row.NumIndirectFailed} indirect-failed</span> / <span class=\"text-success\">${row.NumOk} ok</span>`
+      `<span class=\"text-danger\">${row.NumFailed} failed</span> / <span class=\"text-warning-emphasis\">${row.NumIndirectFailed} indirect-failed</span> / <span class=\"text-success\">${row.NumOk} ok</span>`
   },
   {data: "BuildUser"}
 ];
