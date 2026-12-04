@@ -23,6 +23,19 @@ $(document).ready(function() {
     }
   });
 
+  var select2 = $pkg.data('select2');
+  if (select2 && select2.$container) {
+    select2.$container[0].addEventListener('keydown', function(e) {
+      if ((e.key === 'Enter' || e.which === 13) && !e.isComposing &&
+          !e.altKey && !e.ctrlKey && !e.metaKey && !e.shiftKey &&
+          !select2.isOpen() && $pkg.val()) {
+        e.preventDefault();
+        e.stopPropagation();
+        $('#pkgresults').trigger('submit');
+      }
+    }, true);
+  }
+
   setTimeout(function() {
     $pkg.select2('open');
     var searchField = document.querySelector('.select2-container--open .select2-search__field');
