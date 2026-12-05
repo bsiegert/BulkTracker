@@ -36,11 +36,5 @@ $(document).ready(function() {
     }, true);
   }
 
-  setTimeout(function() {
-    $pkg.select2('open');
-    var searchField = document.querySelector('.select2-container--open .select2-search__field');
-    if (searchField) {
-      searchField.focus();
-    }
-  }, 500);
+  $pkg.select2('focus');
 });
