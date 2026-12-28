@@ -122,7 +122,10 @@ func (b *BuildDetails) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 
 	build, err := b.DB.GetBuild(ctx, buildID)
 	if err != nil {
-		log.Warningf(ctx, "getting build record: %s", err)
+		// A build ID that doesn't exist is not worth a warning.
+		if !errors.Is(err, sql.ErrNoRows) {
+			log.Warningf(ctx, "getting build record: %s", err)
+		}
 		return
 	}
 	templates.BulkBuildInfo(w, &build)
